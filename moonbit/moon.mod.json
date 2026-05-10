@@ -1,0 +1,19 @@
+{
+  "name": "senik/wave_interp",
+  "version": "0.1.0",
+  "readme": "none",
+  "repository": "",
+  "license": "",
+  "keywords": [],
+  "description": "Wave interpolation between Hokusai iterations for WASM",
+  "link": {
+    "wasm": {
+      "exports": [
+        "senik/wave_interp:wave_color",
+        "senik/wave_interp:bg_color",
+        "senik/wave_interp:interp_point",
+        "senik/wave_interp:fuji_opacity"
+      ]
+    }
+  }
+}

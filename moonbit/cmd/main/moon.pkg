@@ -1,0 +1,7 @@
+import {
+  "senik/wave_interp",
+}
+
+options(
+  "is-main": true,
+)
